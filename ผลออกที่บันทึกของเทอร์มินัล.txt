@@ -1,0 +1,25 @@
+Last login: Tue Aug  4 22:26:55 on ttys000
+(base) rantawadee@rantawadee ~ % print("hello")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
